@@ -1,0 +1,5 @@
+# make.fun build ignores — invented for this entry
+node_modules/
+.output/
+*.log
+.DS_Store
